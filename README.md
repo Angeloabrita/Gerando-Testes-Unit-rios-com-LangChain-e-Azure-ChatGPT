@@ -37,7 +37,7 @@ Siga os passos abaixo para configurar e rodar o projeto em seu ambiente local.
 
 1.  **Clone o Repositório**
     ```bash
-    git clone https://github.com/seu-usuario/seu-repositorio.git
+    git clone https://github.com/Angeloabrita/Gerando-Testes-Unit-rios-com-LangChain-e-Azure-ChatGPT.git
     cd seu-repositorio
     ```
 
